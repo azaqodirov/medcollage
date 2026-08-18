@@ -1,0 +1,68 @@
+{
+  "kind": "singleType",
+  "collectionName": "site_settings",
+  "info": {
+    "singularName": "site-setting",
+    "pluralName": "site-settings",
+    "displayName": "Настройки сайта",
+    "description": "Общие настройки сайта: контакты, реквизиты, соцсети"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "siteName": {
+      "type": "string",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "siteNameFull": {
+      "type": "string",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "orgFull": {
+      "type": "string",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "ministry": {
+      "type": "string",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "founded": {
+      "type": "string",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "director": {
+      "type": "string",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "directorTitle": {
+      "type": "string",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "address": {
+      "type": "string",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "phone": {
+      "type": "string",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "email": {
+      "type": "email",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "workingHours": {
+      "type": "string",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "social": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.social-links",
+      "pluginOptions": { "i18n": { "localized": false } }
+    }
+  }
+}

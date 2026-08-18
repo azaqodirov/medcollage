@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_shared_staff_members",
+  "info": {
+    "displayName": "Сотрудник кафедры",
+    "icon": "user"
+  },
+  "options": {},
+  "attributes": {
+    "name": { "type": "string", "required": true, "pluginOptions": { "i18n": { "localized": true } } },
+    "role": { "type": "string", "pluginOptions": { "i18n": { "localized": true } } },
+    "photo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    }
+  }
+}

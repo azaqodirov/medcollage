@@ -1,0 +1,388 @@
+{
+  "meta": {
+    "siteName": "Medical College",
+    "siteNameFull": "Republican Medical College",
+    "orgFull": "State Educational Institution \"Republican Medical College\"",
+    "ministry": "Ministry of Health and Social Protection of the Population of the Republic of Tajikistan",
+    "founded": "1935",
+    "director": "Jabborzoda Umed Ubaydullo",
+    "directorTitle": "Director of the College",
+    "address": "248 Rahmon Nabiev St., Dushanbe, Tajikistan",
+    "phone": "+992 (372) 39-89-44",
+    "email": "medcoll.tj@mail.ru"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "aboutHistory": "College History",
+    "aboutMission": "Mission & Values",
+    "aboutLeadership": "Leadership",
+    "specialties": "Programs",
+    "departments": "Departments",
+    "administration": "Board of Directors",
+    "news": "News",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "applyNow": "Apply Now"
+  },
+  "topbar": {
+    "workingHours": "Working days: 08:00 – 17:00",
+    "follow": "Follow us"
+  },
+  "common": {
+    "readMore": "Read more",
+    "viewAll": "View all",
+    "applyNow": "Apply now",
+    "learnMore": "Learn more",
+    "sendMessage": "Send message",
+    "backToList": "Back to list",
+    "duration": "Duration",
+    "qualification": "Qualification",
+    "language": "Language of instruction",
+    "years": "years",
+    "download": "Download",
+    "share": "Share",
+    "search": "Search...",
+    "cmsError": "Failed to load data from the server. Please try refreshing the page."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Founded in 1935",
+      "title": "Welcome to Republican Medical College",
+      "subtitle": "For more than 85 years we have been preparing qualified mid-level medical professionals for the healthcare system of the Republic of Tajikistan.",
+      "ctaPrimary": "Apply Now",
+      "ctaSecondary": "About the College",
+      "statStudents": "Students",
+      "statPrograms": "Programs",
+      "statTeachers": "Teachers",
+      "statYears": "Years of experience"
+    },
+    "intro": {
+      "eyebrow": "Fields of Study",
+      "title": "College Programs",
+      "text": "The college trains mid-level medical professionals across six fields of study that respond to the needs of the country's healthcare system."
+    },
+    "about": {
+      "eyebrow": "About Us",
+      "title": "Raising medical professionals ready to lead",
+      "text1": "Republican Medical College is a state educational institution under the Ministry of Health and Social Protection of the Population of the Republic of Tajikistan. Since 1935 the college has trained qualified mid-level medical personnel.",
+      "text2": "We combine a solid theoretical foundation with hands-on training in clinics and on modern equipment, shaping responsible and competent specialists.",
+      "badge": "85+ years of training medical professionals",
+      "point1": "State accreditation and recognized diplomas",
+      "point2": "Practice at the country's leading medical institutions",
+      "point3": "International cooperation with CIS countries"
+    },
+    "life": {
+      "eyebrow": "College Life",
+      "title": "Everyday life at the college",
+      "text": "Classrooms, practical training, student events and everyday life at the college."
+    },
+    "admissions": {
+      "title": "Admissions are open",
+      "text": "Submit your documents online or in person to the admissions committee and become part of the medical community.",
+      "cta": "Apply now",
+      "count": "4500+",
+      "countLabel": "graduates working in the healthcare system"
+    },
+    "notices": {
+      "eyebrow": "Notices",
+      "title": "Latest notices",
+      "text": "Follow the latest notices from the admissions committee, academic office and departments."
+    },
+    "departments": {
+      "eyebrow": "Structure",
+      "title": "Departments and units",
+      "text": "The learning process is delivered by specialized departments bringing together experienced teachers and practicing physicians."
+    },
+    "quote": {
+      "eyebrow": "Director's Word",
+      "text": "Our main task is not only to train qualified medical workers, but to raise people devoted to caring for the nation's health, with high professional and moral qualities.",
+      "name": "Jabborzoda Umed Ubaydullo",
+      "role": "Director, Republican Medical College"
+    },
+    "events": {
+      "eyebrow": "Events",
+      "title": "Upcoming events",
+      "viewAll": "View all events"
+    },
+    "news": {
+      "eyebrow": "College News",
+      "title": "Latest news and events",
+      "text": "Up-to-date information about the learning process, events and achievements of the college."
+    },
+    "partners": {
+      "title": "International Cooperation",
+      "text": "The college maintains partnerships with medical education institutions in CIS countries — Kazakhstan, Kyrgyzstan, Ukraine and Russia."
+    },
+    "cta": {
+      "title": "Ready to start your path in medicine?",
+      "text": "The admissions committee will answer all your questions about programs, documents and application deadlines.",
+      "primary": "Contact admissions",
+      "secondary": "All programs"
+    }
+  },
+  "about": {
+    "hero": { "title": "About the College", "breadcrumb": "About" },
+    "history": {
+      "eyebrow": "Our History",
+      "title": "From 1935 to the present day",
+      "p1": "Republican Medical College is one of the oldest mid-level medical education institutions in Tajikistan. Since its founding in 1935, the college has continuously trained qualified personnel for the country's healthcare system.",
+      "p2": "Over the decades the college has graduated thousands of nurses, paramedics, dentists and other mid-level specialists who now work in hospitals, clinics and medical centers throughout the republic and beyond.",
+      "p3": "Today the college operates under the Ministry of Health and Social Protection of the Population of the Republic of Tajikistan, continuing to develop its facilities, introduce modern educational standards and expand international cooperation.",
+      "milestone1Year": "1935",
+      "milestone1Text": "College founded",
+      "milestone2Year": "1960s",
+      "milestone2Text": "Expansion of programs",
+      "milestone3Year": "1991",
+      "milestone3Text": "Operating within independent Tajikistan",
+      "milestone4Year": "Today",
+      "milestone4Text": "6 programs, thousands of graduates"
+    },
+    "mission": {
+      "eyebrow": "Mission & Values",
+      "title": "Our Mission",
+      "text": "To train highly qualified, responsible and humane mid-level medical professionals capable of providing quality care to the population and worthily representing national medicine.",
+      "value1Title": "Professionalism",
+      "value1Text": "High standards of theoretical and practical training for students.",
+      "value2Title": "Humanity",
+      "value2Text": "Instilling respect for patients, compassion and medical ethics.",
+      "value3Title": "Development",
+      "value3Text": "Continuous updating of programs in line with advances in medicine.",
+      "value4Title": "Responsibility",
+      "value4Text": "Discipline and diligence as the foundation of the medical profession."
+    },
+    "leadership": {
+      "eyebrow": "Leadership",
+      "title": "College Administration",
+      "text": "The college is led by a team of experienced educators and education administrators.",
+      "directorBio": "Jabborzoda Umed Ubaydullo leads Republican Medical College, ensuring the institution's development, the quality of professional training, and cooperation with the Ministry of Health and Social Protection of the Population of the Republic of Tajikistan."
+    },
+    "accreditation": {
+      "title": "State Institution",
+      "text": "The college operates under the Ministry of Health and Social Protection of the Population of the Republic of Tajikistan in accordance with the Healthcare Code of the Republic of Tajikistan."
+    }
+  },
+  "specialties": {
+    "hero": { "title": "Programs", "breadcrumb": "Programs" },
+    "intro": {
+      "eyebrow": "Fields of Study",
+      "title": "Choose your program",
+      "text": "The college offers educational programs in six mid-level medical education specialties."
+    },
+    "cta": {
+      "title": "Not sure which program to choose?",
+      "text": "The admissions committee will help you decide on a field of study and answer your questions about enrollment.",
+      "button": "Ask a question"
+    },
+    "items": [
+      {
+        "slug": "social-welfare",
+        "title": "Social Welfare",
+        "titleTj": "Кори ҳифзи иҷтимоӣ",
+        "short": "Training specialists in social and medical support for the population.",
+        "description": "The program trains specialists capable of providing social and medical assistance to the population, working with vulnerable groups, and coordinating social support in medical and social institutions.",
+        "skills": ["Fundamentals of social work", "First medical aid", "Communication psychology", "Organization of social protection"],
+        "duration": "3",
+        "qualification": "Social Welfare Specialist"
+      },
+      {
+        "slug": "dentistry",
+        "title": "Dentistry",
+        "titleTj": "Кори табобати дандон",
+        "short": "Training dentists and dental assistants.",
+        "description": "Students study the prevention, diagnosis and treatment of dental diseases, and develop practical skills using modern dental equipment under the guidance of experienced practitioners.",
+        "skills": ["Therapeutic dentistry", "Oral disease prevention", "Dental materials", "Chairside assisting"],
+        "duration": "3",
+        "qualification": "Dentist"
+      },
+      {
+        "slug": "nursing-cosmetology",
+        "title": "Nursing in Cosmetology",
+        "titleTj": "Кори ҳамширагӣ дар косметология",
+        "short": "Training nurses specializing in cosmetology.",
+        "description": "The program combines core nursing training with the study of cosmetology procedures, skin care and safe aesthetic practices under medical supervision.",
+        "skills": ["Fundamentals of nursing", "Cosmetology procedures", "Dermatology", "Sanitation and hygiene"],
+        "duration": "3",
+        "qualification": "Nurse-Cosmetologist"
+      },
+      {
+        "slug": "radiology",
+        "title": "Radiology Diagnostics and Therapy",
+        "titleTj": "Ташхис ва табобати нурӣ",
+        "short": "Training specialists in radiological diagnostics.",
+        "description": "Students master radiological diagnostic methods, radiation safety rules and the operation of diagnostic equipment in medical institutions.",
+        "skills": ["Radiology", "Radiation safety", "Radiation therapy", "Diagnostic imaging"],
+        "duration": "3",
+        "qualification": "Radiologic Technologist"
+      },
+      {
+        "slug": "medical-sanitary",
+        "title": "Medical and Sanitary Care",
+        "titleTj": "Кори тиббӣ-офиятӣ",
+        "short": "Training paramedics and sanitary-epidemiological specialists.",
+        "description": "The program trains specialists in primary medical and sanitary care, sanitary control and disease prevention at the primary healthcare level.",
+        "skills": ["Emergency care", "Sanitary-epidemiological control", "Preventive medicine", "Public health"],
+        "duration": "3",
+        "qualification": "Paramedic"
+      },
+      {
+        "slug": "medical-equipment",
+        "title": "Medical Equipment Operation",
+        "titleTj": "Истифодабарии техника ва таҷҳизоти тиббӣ",
+        "short": "Training technical specialists in medical equipment maintenance.",
+        "description": "Students study the design, operation and technical maintenance of modern medical equipment used in healthcare institutions.",
+        "skills": ["Medical equipment", "Electronics and automation", "Technical maintenance", "Metrology and standardization"],
+        "duration": "3",
+        "qualification": "Medical Equipment Technician"
+      }
+    ]
+  },
+  "departments": {
+    "hero": { "title": "Departments", "breadcrumb": "Departments" },
+    "intro": {
+      "eyebrow": "Academic Units",
+      "title": "College Departments",
+      "text": "The learning process is delivered by specialized departments bringing together experienced teachers of theoretical and clinical disciplines."
+    },
+    "staffTitle": "Department Faculty",
+    "headDefaultRole": "Head of Department",
+    "items": [
+      { "title": "Department of Theoretical Disciplines", "text": "Teaching general education and pre-professional subjects: anatomy, physiology, biology and Latin." },
+      { "title": "Department of Clinical Disciplines", "text": "Training in therapy, surgery, pediatrics and other clinical fields with practice at clinical sites." },
+      { "title": "Department of Nursing", "text": "Building practical nursing care skills, medical documentation, and patient care." },
+      { "title": "Department of Dentistry", "text": "Training in therapeutic and preventive dentistry using modern equipment." },
+      { "title": "Department of Public Health", "text": "Studying sanitation, epidemiology and healthcare organization." },
+      { "title": "Department of Humanities and Natural Sciences", "text": "Teaching languages, history, physical education and natural sciences." }
+    ]
+  },
+  "administration": {
+    "hero": { "title": "Board of Directors", "breadcrumb": "Board of Directors" },
+    "intro": {
+      "eyebrow": "Leadership",
+      "title": "Board of Directors and Administration",
+      "text": "Strategic management of the college is carried out by the board of directors together with the heads of academic and administrative units."
+    },
+    "members": [
+      { "name": "Jabborzoda Umed Ubaydullo", "role": "Director of the College" },
+      { "name": "Deputy Director", "role": "Academic Affairs" },
+      { "name": "Deputy Director", "role": "Student Affairs" },
+      { "name": "Deputy Director", "role": "Clinical Practice" },
+      { "name": "Chief Accountant", "role": "Financial and Economic Affairs" },
+      { "name": "Academic Secretary", "role": "Methodology and Education Quality" }
+    ]
+  },
+  "news": {
+    "hero": { "title": "News", "breadcrumb": "News" },
+    "intro": {
+      "eyebrow": "News & Events",
+      "title": "College News",
+      "text": "Stay up to date with the latest events, notices and achievements of Republican Medical College."
+    },
+    "detail": { "breadcrumb": "News", "related": "Related news" },
+    "noResults": "No results found for your search.",
+    "items": [
+      {
+        "slug": "priyom-2026",
+        "date": "2026-06-15",
+        "category": "Admissions",
+        "title": "Applications open for the new academic year",
+        "excerpt": "The admissions committee has opened document submission for applicants across all programs for the upcoming academic year.",
+        "content": "The Admissions Committee of Republican Medical College announces the opening of document submission for applicants across all six programs for the upcoming academic year. Applicants must submit a complete set of documents within the established deadlines. Detailed information about requirements and deadlines is available from the college admissions committee at 248 Rahmon Nabiev St., Dushanbe, or by phone at +992 (372) 39-89-44."
+      },
+      {
+        "slug": "den-otkrytyh-dverey",
+        "date": "2026-05-20",
+        "category": "Events",
+        "title": "Open Day for prospective applicants",
+        "excerpt": "The college invites school graduates and their parents to an open day with a tour of the academic buildings.",
+        "content": "Republican Medical College held an open day for school graduates and their parents. Guests toured classrooms, laboratories and the college's facilities, and admissions committee representatives answered questions about programs and enrollment conditions."
+      },
+      {
+        "slug": "praktika-klinika",
+        "date": "2026-04-10",
+        "category": "Academics",
+        "title": "Students complete practice at leading clinics in the capital",
+        "excerpt": "Senior students have completed clinical practice at medical institutions in Dushanbe.",
+        "content": "Senior students of Republican Medical College completed clinical practice at leading medical institutions in Dushanbe. The practice allowed them to reinforce theoretical knowledge and gain hands-on experience under the guidance of experienced doctors and nurses."
+      },
+      {
+        "slug": "konferentsiya-2026",
+        "date": "2026-03-05",
+        "category": "Conferences",
+        "title": "Scientific-practical conference for teachers and students",
+        "excerpt": "The college held its annual scientific-practical conference dedicated to current issues in medicine.",
+        "content": "Republican Medical College held its annual scientific-practical conference with the participation of teachers and students. Participants presented papers on current issues in clinical medicine, nursing and public health."
+      },
+      {
+        "slug": "sotrudnichestvo-sng",
+        "date": "2026-02-12",
+        "category": "Cooperation",
+        "title": "Expanding cooperation with medical colleges in CIS countries",
+        "excerpt": "The college is expanding partnerships with educational institutions in Kazakhstan, Kyrgyzstan, Ukraine and Russia.",
+        "content": "Republican Medical College continues to develop international cooperation with medical education institutions in CIS countries. The partnership includes exchange of experience, joint methodological seminars and teacher professional development."
+      },
+      {
+        "slug": "gazeta-shafqat",
+        "date": "2026-01-18",
+        "category": "Publications",
+        "title": "New issue of the \"Shafqat\" newspaper released",
+        "excerpt": "A new issue of the college newspaper \"Shafqat\" has been published, dedicated to student and faculty life.",
+        "content": "The college has released a new issue of the \"Shafqat\" newspaper, covering student achievements, events and faculty life. The newspaper is published regularly and distributed among students and staff."
+      }
+    ]
+  },
+  "gallery": {
+    "hero": { "title": "Gallery", "breadcrumb": "Gallery" },
+    "intro": {
+      "eyebrow": "College Life",
+      "title": "Photo Gallery",
+      "text": "Classrooms, practical training and student life at the college in pictures."
+    },
+    "categories": ["All", "Academics", "Practice", "Events", "Campus"],
+    "empty": "Photos are coming soon — the college team is filling the gallery."
+  },
+  "contact": {
+    "hero": { "title": "Contact", "breadcrumb": "Contact" },
+    "intro": {
+      "eyebrow": "Get in touch",
+      "title": "We're always here to help",
+      "text": "The admissions committee and college administration are ready to answer your questions."
+    },
+    "form": {
+      "name": "Your name",
+      "email": "Email address",
+      "phone": "Phone number",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send message",
+      "sending": "Sending...",
+      "sentTitle": "Message sent",
+      "sentText": "Thank you! The admissions committee will contact you shortly.",
+      "sendAnother": "Send another message",
+      "errorText": "Failed to send the message. Please check your internet connection and try again."
+    },
+    "info": {
+      "addressTitle": "Address",
+      "phoneTitle": "Phone",
+      "emailTitle": "Email",
+      "hoursTitle": "Admissions office hours"
+    }
+  },
+  "footer": {
+    "about": "A state educational institution training qualified mid-level medical professionals since 1935.",
+    "quickLinks": "Quick Links",
+    "programs": "Programs",
+    "contactUs": "Contact Us",
+    "newsletter": "Newsletter",
+    "newsletterText": "Subscribe to receive college news and notices.",
+    "subscribe": "Subscribe",
+    "emailPlaceholder": "Your email",
+    "rights": "All rights reserved.",
+    "madeFor": "Official website of the college"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "Sorry, the page you are looking for does not exist or has been moved.",
+    "button": "Back to home"
+  }
+}

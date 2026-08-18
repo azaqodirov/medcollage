@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-heading: "Inter", "Segoe UI", system-ui, sans-serif;
+
+  --color-navy-950: #051229;
+  --color-navy-900: #071a3b;
+  --color-navy-800: #0a2456;
+  --color-navy-700: #0d2f6e;
+  --color-primary-950: #071a3b;
+  --color-primary-900: #0a2456;
+  --color-primary-800: #0d2f6e;
+  --color-primary-700: #113a89;
+  --color-primary-600: #1548a8;
+  --color-primary-500: #1c5cc9;
+  --color-primary-400: #3b78de;
+  --color-primary-300: #6fa0ea;
+  --color-primary-200: #a9c6f2;
+  --color-primary-100: #d6e4fa;
+  --color-primary-50: #eff5fd;
+
+  --color-gold-600: #c9821e;
+  --color-gold-500: #e59a2b;
+  --color-gold-400: #f2ad3d;
+  --color-gold-300: #f6c46e;
+  --color-gold-100: #fdf0dc;
+
+  --shadow-soft: 0 20px 45px -20px rgba(7, 26, 59, 0.35);
+  --shadow-card: 0 10px 30px -12px rgba(7, 26, 59, 0.18);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-navy-900);
+  background-color: #ffffff;
+}
+
+::selection {
+  background-color: var(--color-gold-400);
+  color: var(--color-navy-950);
+}
+
+.container-app {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.section-py {
+  padding-top: 4.5rem;
+  padding-bottom: 4.5rem;
+}
+
+@media (max-width: 768px) {
+  .section-py {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  border-radius: 9999px;
+  padding: 0.85rem 1.75rem;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background-color: var(--color-gold-400);
+  color: var(--color-navy-950);
+}
+.btn-primary:hover {
+  background-color: var(--color-gold-500);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+  color: white;
+}
+.btn-outline:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.btn-navy {
+  background-color: var(--color-primary-800);
+  color: white;
+}
+.btn-navy:hover {
+  background-color: var(--color-primary-700);
+  transform: translateY(-2px);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-gold-600);
+}
+
+.eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 1.5rem;
+  height: 2px;
+  background-color: var(--color-gold-500);
+}
+
+.card-shadow {
+  box-shadow: var(--shadow-card);
+}
+
+.bg-dots {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.25) 1.5px, transparent 1.5px);
+  background-size: 18px 18px;
+}

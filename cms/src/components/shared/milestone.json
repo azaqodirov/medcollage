@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_shared_milestones",
+  "info": {
+    "displayName": "Веха истории",
+    "icon": "calendar"
+  },
+  "options": {},
+  "attributes": {
+    "year": { "type": "string", "required": true, "pluginOptions": { "i18n": { "localized": true } } },
+    "text": { "type": "string", "required": true, "pluginOptions": { "i18n": { "localized": true } } }
+  }
+}

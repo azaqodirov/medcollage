@@ -1,0 +1,59 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_page_contents",
+  "info": {
+    "singularName": "about-page-content",
+    "pluralName": "about-page-contents",
+    "displayName": "Страница «О колледже»",
+    "description": "Редакционные тексты страницы «О колледже»"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "historyEyebrow": { "type": "string", "pluginOptions": { "i18n": { "localized": true } } },
+    "historyTitle": { "type": "string", "pluginOptions": { "i18n": { "localized": true } } },
+    "historyP1": { "type": "text", "pluginOptions": { "i18n": { "localized": true } } },
+    "historyP2": { "type": "text", "pluginOptions": { "i18n": { "localized": true } } },
+    "historyP3": { "type": "text", "pluginOptions": { "i18n": { "localized": true } } },
+    "milestones": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.milestone",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "historyImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+
+    "missionEyebrow": { "type": "string", "pluginOptions": { "i18n": { "localized": true } } },
+    "missionTitle": { "type": "string", "pluginOptions": { "i18n": { "localized": true } } },
+    "missionText": { "type": "text", "pluginOptions": { "i18n": { "localized": true } } },
+    "values": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.value-item",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+
+    "leadershipEyebrow": { "type": "string", "pluginOptions": { "i18n": { "localized": true } } },
+    "leadershipTitle": { "type": "string", "pluginOptions": { "i18n": { "localized": true } } },
+    "leadershipText": { "type": "text", "pluginOptions": { "i18n": { "localized": true } } },
+    "directorBio": { "type": "text", "pluginOptions": { "i18n": { "localized": true } } },
+    "directorImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+
+    "accreditationTitle": { "type": "string", "pluginOptions": { "i18n": { "localized": true } } },
+    "accreditationText": { "type": "text", "pluginOptions": { "i18n": { "localized": true } } }
+  }
+}

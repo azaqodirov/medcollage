@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_shared_social_links",
+  "info": {
+    "displayName": "Соцсети",
+    "icon": "share-alt"
+  },
+  "options": {},
+  "attributes": {
+    "facebook": { "type": "string" },
+    "instagram": { "type": "string" },
+    "telegram": { "type": "string" },
+    "youtube": { "type": "string" }
+  }
+}
